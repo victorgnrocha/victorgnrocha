@@ -16,13 +16,24 @@
 <img src="https://img.shields.io/badge/Robótica-ROS2-000000?style=flat-square&logo=ros&logoColor=white" alt="ROS2">
 <img src="https://img.shields.io/badge/Joinville-SC-000000?style=flat-square" alt="Joinville, SC">
 
+<br><br>
+
+<img src="./assets/go2.svg" width="49%" alt="Animação do quadrúpede Unitree Go2 andando com LiDAR">
+<img src="./assets/rs601.svg" width="49%" alt="Animação do braço RebotArm RS601 fazendo pick and place">
+
 </div>
 
 ---
 
 ## Sobre mim
 
-Estudante de Engenharia Mecatrônica na Universidade Federal de Santa Catarina (UFSC), campus Joinville. Hoje faço estágio em Engenharia Robótica na **Zion Robotics**, onde trabalho com robôs de serviço e segurança usando ROS2, C++ e Python.
+Estudante de Engenharia Mecatrônica na Universidade Federal de Santa Catarina (UFSC), campus Joinville, e estagiário em Engenharia Robótica na **Zion Robotics**.
+
+Desenvolvo as **camadas de inteligência entre o hardware e o software**: o que fica entre sensores e atuadores de um lado e as aplicações do outro, e que torna os robôs mais inteligentes, eficientes e seguros no trabalho a que se propõem. Do quadrúpede Unitree Go2 ao braço RebotArm RS601, trabalho com ROS2, C++ e Python.
+
+<div align="center">
+  <img src="./assets/layers.svg" width="100%" alt="Hardware, camada de inteligência e software">
+</div>
 
 ## Experiência
 
