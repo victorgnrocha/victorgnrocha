@@ -1,52 +1,90 @@
-<img align='right' src="https://github-readme-stats.vercel.app/api?username=victorgnrocha&show_icons=true&title_color=783c00&text_color=af552e&icon_color=783c00&bg_color=f8efd4&cache_seconds=2300" alt="ilustração do status do github">
+<div align="center">
 
-### Oi! Meu nome é Víctor!
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/zion-robotics-logo-white.png">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/zion-robotics-logo-black.png">
+  <img src="./assets/zion-robotics-logo-black.png" alt="Zion Robotics" height="22">
+</picture>
 
-<img src="https://img.shields.io/static/v1?label=Github&message=victorgnrocha&color=f8efd4&style=for-the-badge&logo=GitHub"
-    alt="Static GitHub">
+<br><br>
 
-<p>Estudante de Engenharia Mecatrônica na Universidade Federal de Santa Catarina Joinville - Estagiário no Laboratório de Inteligência Artificial do Àgora Tech Park.</p>
+# Víctor Rocha
+
+**Estagiário em Engenharia Robótica na Zion Robotics** · Engenharia Mecatrônica na UFSC Joinville
+
+<a href="https://github.com/victorgnrocha"><img src="https://img.shields.io/badge/GitHub-victorgnrocha-000000?style=flat-square&logo=github&logoColor=white" alt="GitHub victorgnrocha"></a>
+<img src="https://img.shields.io/badge/Robótica-ROS2-000000?style=flat-square&logo=ros&logoColor=white" alt="ROS2">
+<img src="https://img.shields.io/badge/Joinville-SC-000000?style=flat-square" alt="Joinville, SC">
+
+</div>
+
+---
+
+## Sobre mim
+
+Estudante de Engenharia Mecatrônica na Universidade Federal de Santa Catarina (UFSC), campus Joinville. Hoje faço estágio em Engenharia Robótica na **Zion Robotics**, onde trabalho com robôs de serviço e segurança usando ROS2, C++ e Python.
+
+## Experiência
+
+<table>
+  <tr>
+    <td width="120" align="center">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="./assets/zion-robotics-logo-white.png">
+        <img src="./assets/zion-robotics-logo-black.png" alt="Zion Robotics" width="100">
+      </picture>
+    </td>
+    <td>
+      <b>Estagiário em Engenharia Robótica</b> · Atual<br>
+      Zion Robotics<br>
+      <sub><code>ROS2</code> <code>C++</code> <code>Python</code></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="120" align="center">
+      <b>Ágora</b>
+    </td>
+    <td>
+      <b>Estagiário</b> · Meio período<br>
+      Laboratório de Inteligência Artificial · Ágora Tech Park<br>
+      <sub><code>ROS2</code> <code>C++</code> <code>Python</code> <code>Next.js</code> <code>Vite</code></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="120" align="center">
+      <img src="https://identidade.ufsc.br/files/2017/10/vertical_extenso_fundo_claro_ok.png" alt="UFSC" width="64">
+    </td>
+    <td>
+      <b>Engenharia Mecatrônica</b> · Graduação<br>
+      <a href="https://joinville.ufsc.br">UFSC · Campus Joinville</a><br>
+      <sub><code>Python</code> <code>C++</code> <code>C</code> <code>JavaScript</code> <code>TypeScript</code></sub>
+    </td>
+  </tr>
+</table>
+
+## Stack
+
+| Área | Tecnologias |
+|---|---|
+| Robótica | ![ROS2](https://img.shields.io/badge/ROS2-000000?style=flat-square&logo=ros&logoColor=white) ![Python](https://img.shields.io/badge/Python-000000?style=flat-square&logo=python&logoColor=white) ![C++](https://img.shields.io/badge/C++-000000?style=flat-square&logo=cplusplus&logoColor=white) |
+| Sistemas embarcados | ![C](https://img.shields.io/badge/C-000000?style=flat-square&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/C++-000000?style=flat-square&logo=cplusplus&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-000000?style=flat-square&logo=linux&logoColor=white) |
+| Web e interfaces | ![TypeScript](https://img.shields.io/badge/TypeScript-000000?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-000000?style=flat-square&logo=javascript&logoColor=white) ![React](https://img.shields.io/badge/React-000000?style=flat-square&logo=react&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-000000?style=flat-square&logo=vite&logoColor=white) |
+
+- **Python**: programas e protótipos de robótica
+- **C++**: sistemas embarcados e interfaces gráficas
+- **C**: desenvolvimento de sistemas
+
+## GitHub
 
 <div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=victorgnrocha&show_icons=true&hide_border=true&bg_color=000000&title_color=ffffff&text_color=c8c8c8&icon_color=ffffff&cache_seconds=21600">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=victorgnrocha&show_icons=true&hide_border=true&bg_color=ffffff&title_color=141414&text_color=323232&icon_color=141414&cache_seconds=21600" alt="Estatísticas do GitHub de victorgnrocha">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=victorgnrocha&hide_border=true&short_numbers=true&background=000000&ring=ffffff&fire=ffffff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ffffff&sideLabels=c8c8c8&dates=9a9a9a&stroke=262626">
+  <img height="165" src="https://streak-stats.demolab.com/?user=victorgnrocha&hide_border=true&short_numbers=true&background=ffffff&ring=141414&fire=141414&currStreakNum=141414&sideNums=141414&currStreakLabel=141414&sideLabels=323232&dates=6e6e6e&stroke=e6e6e6" alt="Sequência de contribuições de victorgnrocha">
+</picture>
+
 </div>
-
---- 
-
-<div class="display: flex; gap: 10px; align-items: center;">
-    <a href="https://github.com/DenverCoder1/github-readme-streak-stats">
-        <img height="170"
-            src="https://github-readme-streak-stats-eight.vercel.app/?user=victorgnrocha&theme=material-palenight&hide_border=true&short_numbers=true"
-            alt="Stats Streak" />
-    </a>
-
-</div>
-
-### Linguagens:
-- Python -  Voltado para Implementação de Programas/Protótipos Robóticos
-- C++ Para Sistemas Embarcados, Interfaces gráficas.
-- C - Desenvolvimento de Sistemas.
-- JavaScript.
-- TypeScript.
-- Experiência com diversos frameworks como: NextJS, React, Vite.
-
-### Experiência de Trabalho:
-
-Na visão abaixo você encontrará minhas experiências recentes:
-
-<img align="left" height="94px" width="94px" alt="Warpnet" src="https://identidade.ufsc.br/files/2017/10/vertical_extenso_fundo_claro_ok.png"/>
-
-Estudante \
-[**UFSC - Joinville**](https://www.ufsc.br) • Full-time \
-Linguagens & Tecnologias: `Python, C++, C, JavaScript, Type-Script...`, \
-
-<img align="left" height="94px" width="94px" alt="Warpnet" src="https://encrypted-tbn0.gstatic.com/imagesq=tbn:ANd9GcR8hdxIJ7fTASTy1SN9Qbg8vFwpM3COih2WICq9ee3Y_A&s"/>
-
-Estagiário \
-[**Laboratório de Inteligência Artificial - Ágora Tech Park By Nexus AI.] • Half-time \
-Tecnologias: `ROS2, C++, Python, NextJS, Vite...`, \
-
-###
-
-https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8hdxIJ7fTASTy1SN9Qbg8vFwpM3COih2WICq9ee3Y_A&s
-
-
