@@ -18,8 +18,8 @@
 
 <br><br>
 
-<img src="./assets/go2.svg" width="49%" alt="Animação do quadrúpede Unitree Go2 andando com LiDAR">
-<img src="./assets/rs601.svg" width="49%" alt="Animação do braço RebotArm RS601 fazendo pick and place">
+<img src="./assets/go2.gif" width="49%" alt="Modelo 3D do quadrúpede Unitree Go2 dando um mortal para trás">
+<img src="./assets/rs601.gif" width="49%" alt="Modelo 3D do braço Seeed reBot Arm B601-RS dando oi">
 
 </div>
 

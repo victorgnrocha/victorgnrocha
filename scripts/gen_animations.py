@@ -1,4 +1,4 @@
-"""Gera SVGs animados (SMIL) do Go2 e do RebotArm RS601 para o README.
+"""Gera o SVG animado (SMIL) das camadas para o README.
 
 Uso: python3 scripts/gen_animations.py assets
 """
@@ -251,6 +251,7 @@ def layers():
                 f'<animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.08;.92;1" dur="{d}s" begin="{i*1.05:.2f}s" repeatCount="indefinite"/></circle>')
     return frame(W, H, out, "Diagrama: hardware, camada de inteligência e software")
 
-for name, fn in (("go2.svg", go2), ("rs601.svg", rs601), ("layers.svg", layers)):
+# go2/rs601 agora são GIFs 3D gerados por scripts/gen_gifs.py
+for name, fn in (("layers.svg", layers),):
     with open(os.path.join(OUT, name), "w") as fh: fh.write(fn())
 print("ok")
